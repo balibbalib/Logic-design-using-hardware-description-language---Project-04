@@ -2,7 +2,7 @@
 
 An advanced, FPGA-based 9-channel Pulse Width Modulation (PWM) controller designed for the Digilent Nexys A7-100T development board. This project was developed as part of a Master's degree (MSc) Logic Design course using Verilog HDL and Vivado 2022.
 
-## 🌟 Features
+## Features
 
 *   **9-Channel Independent PWM:** Controls the two onboard RGB LEDs (LD16, LD17) and an optional 3rd external RGB LED via the Pmod JA port.
 *   **Hardware Gamma Correction:** A switchable 256-byte Look-Up Table (LUT) implementing a $\gamma = 2.2$ curve for biologically accurate, linear perceived brightness.
@@ -14,7 +14,7 @@ An advanced, FPGA-based 9-channel Pulse Width Modulation (PWM) controller design
 *   **Real-time Hex Diagnostic Display:** An 8-digit 7-segment display driver showing the active target, mode, ROM preset, and hexadecimal RGB values.
 *   **Safety Integrated:** Hardcoded 50% max duty cycle limit on onboard LEDs to prevent excessive brightness, while preserving full 8-bit (256-step) resolution using a 9-bit comparator base.
 
-## 📂 Repository Structure
+## Repository Structure
 
 *   `src/` - Verilog HDL source files
     *   `rgb_controller_top.v` - Top-level FSM and datapath integration
@@ -34,7 +34,7 @@ An advanced, FPGA-based 9-channel Pulse Width Modulation (PWM) controller design
 2.  **External LED (Optional):** Connect a common-cathode RGB LED to **Pmod JA** (Top row: JA1=Red, JA2=Green, JA3=Blue, JA5=GND). *Note: The JA port features built-in 200Ω series protection resistors.*
 3.  **Clock:** 100 MHz global system clock.
 
-## 🎮 User Interface Guide
+## User Interface Guide
 
 ### Switches (`SW[15:0]`)
 | Switch | Function | Description |
