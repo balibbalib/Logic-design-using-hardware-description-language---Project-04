@@ -28,7 +28,7 @@ An advanced, FPGA-based 9-channel Pulse Width Modulation (PWM) controller design
 *   `sim/`
     *   `tb_pwm_core.v` - Functional testbench for the PWM core
 
-## 🛠️ Hardware Setup
+## Hardware Setup
 
 1.  **Board:** Digilent Nexys A7-100T (Artix-7 XC7A100TCSG324-1)
 2.  **External LED (Optional):** Connect a common-cathode RGB LED to **Pmod JA** (Top row: JA1=Red, JA2=Green, JA3=Blue, JA5=GND). *Note: The JA port features built-in 200Ω series protection resistors.*
@@ -53,7 +53,7 @@ An advanced, FPGA-based 9-channel Pulse Width Modulation (PWM) controller design
 *   **BTNU / BTND:** Fine-tune target channel intensity (+8 / -8).
 *   **BTNL (Left):** Master System Reset.
 
-## 📊 Synthesis Results (Vivado 2022.x)
+## Synthesis Results (Vivado 2022.2)
 
 The design is highly optimized, utilizing pipelined multipliers and ROM primitives to ensure timing closure (WNS > 0 ns) at 100 MHz.
 *   **Slice LUTs:** ~280 (< 0.5%)
