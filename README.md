@@ -1,6 +1,6 @@
 # Multichannel RGB LED Controller (Nexys A7-100T)
 
-An advanced, FPGA-based 9-channel Pulse Width Modulation (PWM) controller designed for the Digilent Nexys A7-100T development board. This project was developed as part of a Master's degree (MSc) Logic Design course using Verilog HDL and Vivado 2022.
+An advanced, FPGA-based 9-channel Pulse Width Modulation (PWM) controller designed for the Digilent Nexys A7-100T development board. This project was developed as part of a Master's degree (MSc) "Logic Design Using Hardware Description Language" course using Verilog HDL and Vivado 2022.
 
 ## Features
 
